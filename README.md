@@ -12,4 +12,4 @@
 
 ### Output
 
-<img width="1080" height="2400" alt="output" src="https://github.com/user-attachments/assets/21e59731-8fd2-4d4b-8566-f69f73cf90a7" />
+<img width="500" height="800" alt="output" src="https://github.com/user-attachments/assets/21e59731-8fd2-4d4b-8566-f69f73cf90a7" />
